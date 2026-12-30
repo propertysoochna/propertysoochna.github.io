@@ -4,10 +4,10 @@
   "theme": "India-inspired diagonal",
   "font": "Manrope",
   "motion": "Expressive entrances and scroll flow",
-  "latestBulletin": "2026-12-22",
+  "latestBulletin": "2026-12-30",
   "latestCityBulletins": {
-    "gurugram": "2026-12-22",
-    "noida": "2026-12-22"
+    "gurugram": "2026-12-30",
+    "noida": "2026-12-30"
   },
   "publishedEditionFormat": "open-digest-v1",
   "directoryRegions": 34,
@@ -19,5 +19,5 @@
   ],
   "paidMonthlyRegionPrice": 9,
   "accessMode": "Manual access enquiries; no checkout or membership backend",
-  "generatedAt": "2026-12-21T20:37:03.304319+00:00"
+  "generatedAt": "2026-12-30T04:44:03.388661+00:00"
 }
